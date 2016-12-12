@@ -1,0 +1,936 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#"
+     xml:base="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik"
+     xmlns:ontologi-batik="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasBahanWarna -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasBahanWarna">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isBahanWarnaFrom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasCorak -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasCorak">
+        <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasMotif"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isCorakFrom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasJenis -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasJenis">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isJenisFrom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasMotif -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#hasMotif">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isMotifFrom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Motif"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isBahanWarnaFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isBahanWarnaFrom">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isCorakFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isCorakFrom">
+        <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isMotifFrom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isJenisFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isJenisFrom"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isMotifFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#isMotifFrom"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#nama -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#nama"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#text -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#text"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Motif"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kabupaten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kabupaten">
+        <owl:equivalentClass rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lokasi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lokasi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lokasi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lokasi"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Motif -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Motif"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Alami -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Alami">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Alas-alasan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Alas-alasan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Arakan_Mendung -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Arakan_Mendung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Atraktif -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Atraktif">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Kraton -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Kraton">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Alas-alasan"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madubranta"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Oti_Semen"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Parang_Rusak"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pisan_Bali"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sawat"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sembagen_Huk"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Asih"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Luruh"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Mukti"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Truntum"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Solo"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogya"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pesisir -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pesisir">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Arakan_Mendung"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Caleng"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cupat_Manggu"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jaksa"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Keraton"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Naga"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Rerang_Pita"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sepatu"/>
+        <hasCorak rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Taman_Warna-warni"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cirebon"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Garut"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jenis_Batik"/>
+        <isJenisFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogya"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bebas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bebas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bervariasi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bervariasi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Buketan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Buketan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Buketan_Pagi-Sore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Buketan_Pagi-Sore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Burung_Hong -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Burung_Hong">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Caleng -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Caleng">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Canting_Madura -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Canting_Madura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Capung -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Capung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cemukiran -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cemukiran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Purbonegoro -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Purbonegoro">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Sari_Rembogo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Sari_Rembogo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Sri_Wedari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ceplok_Sri_Wedari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cerah -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cerah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cirebon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cirebon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cupat_Manggu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Cupat_Manggu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Dobi_Gesengan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Dobi_Gesengan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Dobi_Kiki -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Dobi_Kiki">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Garis_Patah -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Garis_Patah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Garut -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Garut">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Gentongan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Gentongan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ikan_Laut -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Ikan_Laut">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jaksa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jaksa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jawa_Hokokai_pagi-sore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jawa_Hokokai_pagi-sore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jlaprang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jlaprang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jogja -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jogja">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jogjakarta"/>
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogya"/>
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogyakarta"/>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D.I. Yogyakarta</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D.I.Y</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DI Yogyakarta</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jogja</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jogjakarta</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yogya</nama>
+        <nama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yogyakarta</nama>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jogjakarta -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Jogjakarta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung_Dwi_Warna -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung_Dwi_Warna">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung_Purbonegoro -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kawung_Purbonegoro">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Keraton -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Keraton">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kesatriyan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kesatriyan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kompeni -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kompeni">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kontemporer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kontemporer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kupu-kupu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kupu-kupu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kupu-kupu_Setaman -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kupu-kupu_Setaman">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Pekalongan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Liong -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Liong">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lung_Kanthi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Lung_Kanthi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madubranta -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madubranta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madura -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Madura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Mencolok -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Mencolok">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Muddanigrat_Yogya -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Muddanigrat_Yogya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Naga -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Naga">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Oti_Semen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Oti_Semen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Palang_Grompol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Palang_Grompol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Palang_Grompol_Ceplak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Palang_Grompol_Ceplak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Parang_Barong -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Parang_Barong">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Kraton"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Parang_Rusak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Parang_Rusak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Kraton"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pekalongan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pekalongan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pisan_Bali -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Pisan_Bali">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Primis -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Primis">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Rerang_Pita -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Rerang_Pita">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sawat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sawat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sekar_Jagad -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sekar_Jagad">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Madura"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sembagen_Huk -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sembagen_Huk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sepatu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sepatu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Asih -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Asih">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Luruh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Luruh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Mukti -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Sido_Mukti">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Coklat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Coklat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Jawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Jawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Putih -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Soga_Putih">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Solo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Solo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Taman_Warna-warni -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Taman_Warna-warni">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Truntum -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Truntum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Truntum_Simping_Mas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Truntum_Simping_Mas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Solo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Udan_Liris -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Udan_Liris">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Corak"/>
+        <isCorakFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Kraton"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Alam -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Alam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Yogyakarta"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Babar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Babar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Sogan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Warna_Sogan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Bahan_Warna"/>
+        <isBahanWarnaFrom rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Batik_Cirebon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogya -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogyakarta -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Yogyakarta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sidhiartha/ontologies/2016/8/ontologi-batik#Kota"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.2.5.20160517-0735) https://github.com/owlcs/owlapi -->
+
