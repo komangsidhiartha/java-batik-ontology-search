@@ -7,17 +7,13 @@ package servlets;
 
 import entities.KataEntity;
 import java.io.File;
-import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.net.URISyntaxException;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.logging.Level;
-import java.util.logging.Logger;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -36,6 +32,11 @@ import text.processors.WeightCalculator;
 public class SearchServlet extends HttpServlet {
 
     private static String[] DOKUMENS = {"/res/dokumen_1.txt", "/res/dokumen_2.txt", "/res/dokumen_3.txt"};
+    private static String[][] TAG_DOKUMENTS = {
+        {"Batik", "Lasem", "Batik Lasem", "Jawa Tengah", "Kabupaten Lasem", "Tiongkok", "Budaya Tiongkok"}, 
+        {"Batik", "Lukisan Batik", "Yogyakarta", "Yogya"}, 
+        {"Batik", "Batik Slobog", "Yogyakarta", "Batik Yogyakarta", "Batik Yogya"}
+    };
     
     /**
      * Processes requests for both HTTP <code>GET</code> and <code>POST</code>
@@ -52,6 +53,10 @@ public class SearchServlet extends HttpServlet {
         System.out.println(request.getParameterMap());
         String query = request.getParameter("query");
         
+        List<KataEntity> queryWords = Tokenizer.tokenFromString(query);
+        queryWords = Tokenizer.removeStopWordFromTokens(queryWords);
+        queryWords = Tokenizer.stemmingTokens(queryWords);
+        
         String ontologiPath = getServletContext().getResource("/res/ontologi-batik.owl").toString();
         OntologyReader ontologyReader = new OntologyReader(ontologiPath);
         
@@ -59,8 +64,12 @@ public class SearchServlet extends HttpServlet {
         List<KataEntity> allWords = new ArrayList<>();
         List<Map<String, Integer>> tfs = new ArrayList<>();
         
-        for (String filePath : DOKUMENS)
+        List<Integer> skippedDocs = new ArrayList<>();
+        Map<Integer, Integer> usedDocs = new HashMap<>();
+        
+        for (int i = 0; i < DOKUMENS.length; i++)
         {
+            String filePath = DOKUMENS[i];
             /*
              *  Proses tokenisasi
              */
@@ -70,9 +79,9 @@ public class SearchServlet extends HttpServlet {
             System.out.println("file content " + fileContents);
             
             boolean containQuery = false;
-            for(String s: query.split(" "))
+            for(KataEntity entity: queryWords)
             {
-                if (fileContents.contains(s))
+                if (fileContents.toLowerCase().contains(entity.getValue().toLowerCase()))
                 {
                     containQuery = true;
                     break;
@@ -80,7 +89,10 @@ public class SearchServlet extends HttpServlet {
             }
             
             if (!containQuery)
+            {
+                skippedDocs.add(i);
                 continue;
+            }
             
             List<KataEntity> tokens = Tokenizer.tokenFromString(fileContents);
             if (tokens == null)
@@ -110,6 +122,7 @@ public class SearchServlet extends HttpServlet {
             
             tokens = ontologyReader.queryForData(tokens);
 
+            usedDocs.put(tokenDokumens.size(), i);
             tokenDokumens.add(tokens);
 
             Map<String, Integer> counter = Tokenizer.countTextAppearances(tokens);
@@ -130,15 +143,6 @@ public class SearchServlet extends HttpServlet {
         Map<String, Integer> dfs = calculator.calculateDFs(allWords, tokenDokumens);
         Map<String, Double> idfs = calculator.calculateIDFs(allWords, dfs, DOKUMENS.length);
         List<Map<String, Double>> bobots = calculator.calculateBobots(tfs, idfs);
-        
-        List<KataEntity> queryWords = new ArrayList<>();
-        
-        for (String s: query.split(" "))
-        {
-            KataEntity entity = new KataEntity();
-            entity.setValue(s);
-            queryWords.add(entity);
-        }
         
         Map<String, Integer> dfsQuery = calculator.calculateDFs(queryWords, tokenDokumens);
         Map<String, Double> idfsQuery = calculator.calculateIDFs(queryWords, dfs, DOKUMENS.length);
@@ -164,16 +168,16 @@ public class SearchServlet extends HttpServlet {
             bobotSVMs.add(bobotSVM);
         }
         
-        Map<Integer, String> rankMap = new HashMap<>();
+        Map<Integer, Integer> rankMap = new HashMap<>();
         
         for(int rank = 0; rank < bobotSVMs.size(); rank++)
         {
-            double max = bobotSVMs.get(0);
-            int maxIdx = 0;
+            double max = Double.MIN_VALUE;
+            int maxIdx = -1;
             
             for (int i = 0; i < bobotSVMs.size(); i++)
             {
-                if (rankMap.containsValue(DOKUMENS[i]))
+                if (rankMap.containsValue(i))
                 {
                     continue;
                 }
@@ -184,8 +188,55 @@ public class SearchServlet extends HttpServlet {
                 }
             }
             
-            rankMap.put(rank, DOKUMENS[maxIdx]);
+            rankMap.put(rank, maxIdx);
         }
+        
+        int benar_benar = 0;
+        int benar_salah = 0;
+        int salah_benar = 0;
+        int salah_salah = 0;
+        for(int rank : rankMap.keySet())
+        {
+            String[] tags = TAG_DOKUMENTS[usedDocs.get(rankMap.get(rank))];
+            boolean ketemu = false;
+            for (String tag: tags)
+            {
+                if (tag.toLowerCase().equals(query.toLowerCase()))
+                {
+                    benar_benar += 1;
+                    ketemu = true;
+                    break;
+                }
+            }
+            
+            if (!ketemu)
+            {
+                salah_benar += 1;
+            }
+        }
+        
+        for(int unused: skippedDocs)
+        {
+            String[] tags = TAG_DOKUMENTS[unused];
+            boolean ketemu = false;
+            for (String tag: tags)
+            {
+                if (tag.toLowerCase().equals(query.toLowerCase()))
+                {
+                    benar_salah += 1;
+                    ketemu = true;
+                    break;
+                }
+            }
+            
+            if (!ketemu)
+            {
+                salah_salah += 1;
+            }
+        }
+        
+        double precision = benar_benar / (double)(benar_benar + salah_benar) * 100;
+        double recall = benar_benar / (double)(benar_benar + benar_salah) * 100;
         
         response.setContentType("text/html;charset=UTF-8");
         try (PrintWriter out = response.getWriter()) {
@@ -206,9 +257,12 @@ public class SearchServlet extends HttpServlet {
             
             for (Integer keys: rankMap.keySet())
             {
-                out.println("<a href= " + getServletContext().getResource(rankMap.get(keys).substring(1)).toURI() 
-                        + ">" + rankMap.get(keys) + "</a> <br />");
+                out.println("<a href= " + getServletContext().getResource(DOKUMENS[usedDocs.get(rankMap.get(keys))].substring(1)).toURI() 
+                        + ">" + DOKUMENS[usedDocs.get(rankMap.get(keys))] + "</a> <br />");
             }
+            
+            out.println("<p>precision " + precision + "%</p>");
+            out.println("<p>recall " + precision + "%</p>");
             
             out.println("</body>");
             out.println("</html>");
